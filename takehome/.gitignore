@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime outputs created by the service. Not part of the repo.
+state/
+lake/
+events/
+share/

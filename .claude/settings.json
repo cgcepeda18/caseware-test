@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m venv /Users/cristiancepeda/Documents/personal/takehome/.venv)",
+      "Bash(/Users/cristiancepeda/Documents/personal/takehome/.venv/bin/pip install *)",
+      "Bash(poetry install *)",
+      "Bash(poetry config *)",
+      "Bash(poetry env *)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(poetry run *)",
+      "Bash(.venv/bin/black --check interop_sync tests)",
+      "Bash(.venv/bin/black interop_sync tests)",
+      "Bash(.venv/bin/pytest)",
+      "Bash(deactivate)",
+      "Bash(env)",
+      "Bash(echo \"pid=$!\")",
+      "Bash(curl -s -f http://127.0.0.1:8000/health)",
+      "Bash(break)",
+      "Bash(curl -s http://127.0.0.1:8000/health)",
+      "Read(//private/tmp/**)",
+      "Bash(.venv/bin/python -c \"from interop_sync.app import run; print\\('import ok'\\)\")",
+      "Bash(.venv/bin/pip show *)",
+      "Bash(unset VIRTUAL_ENV)"
+    ]
+  }
+}
